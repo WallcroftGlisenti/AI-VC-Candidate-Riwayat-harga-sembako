@@ -2,7 +2,32 @@
 
 Ruang kerja riset pasar & produk untuk **"Smart Sembako Tracker"** — layanan pelacakan dan perbandingan riwayat harga bahan pokok (sembako) lintas warung kelontong, pasar tradisional, minimarket, supermarket, dan e-grocery.
 
+> **🌐 Situs demo interaktif:** `index.html` (landing) + `app.html` (aplikasi demo) — siap deploy ke **Vercel** tanpa konfigurasi build (static site).
+>
 > **Catatan:** `source_original.pdf` adalah karya penulis repositori ini dan dipublikasikan secara terbuka — tidak lagi berstatus rahasia. Versi bahasa Inggris dari seluruh dokumen riset tersedia di folder [`en/`](en/).
+
+---
+
+## 🌐 Situs (Demo Interaktif)
+
+| Berkas | Deskripsi |
+|---|---|
+| **`index.html`** | Landing page — hero animasi, ticker harga, statistik (count-up), 6 fitur, cara kerja, grafik riwayat harga animasi, FAQ, CTA, footer. Desain pasar segar (hijau tua + amber + krem), responsif, aksesibel. |
+| **`app.html`** | Demo aplikasi — pencarian dengan sinonim lokal ("migor", "brambang"), halaman SKU dengan grafik interaktif 7/30/90/365 hari + tooltip, daftar toko dengan badge kesegaran, modal alert & lapor, keranjang dengan perbandingan total antar toko, simulasi pindai struk (laser + tabel ekstraksi editable). |
+| **`styles.css`** | Design system lengkap (503 baris) — token warna, komponen, animasi, responsif, `prefers-reduced-motion`. |
+| **`app.js`** | Logika demo — data ilustrasi 10 SKU & 5 toko, riwayat harga deterministik, render grafik SVG halus, keranjang, scanner. |
+| **`vercel.json`** | Konfigurasi Vercel — clean URLs + header keamanan. |
+| **`favicon.svg`** | Ikon merek (keranjang + centang). |
+
+### 🚀 Deploy ke Vercel
+1. Buka [vercel.com/new](https://vercel.com/new) → import repositori ini.
+2. Framework preset: **Other** (static). Build command & output: **kosongkan**.
+3. Klik **Deploy** — selesai. Situs statis langsung tersedia (`index.html` sebagai beranda).
+
+Atau via CLI: `npx vercel --prod` di root repo.
+
+> ⚠️ Semua harga & toko di demo adalah **data ilustrasi** (berbasis riset Des 2026) — bukan data live. Label "Demo · Data ilustrasi" ditampilkan di aplikasi.
+
 
 ---
 
@@ -39,14 +64,19 @@ Ruang kerja riset pasar & produk untuk **"Smart Sembako Tracker"** — layanan p
 
 ## 🧭 Cara menggunakan
 
-1. **Recall cepat:** baca `MEMORY.md` (seluruh angka + strategi dalam 17 bagian).
-2. **Pendalaman:** `ANALYSIS.md` → `ADDENDUM.md` → `UX_RESEARCH.md`.
-3. **Penggunaan programatik:** parsing `facts.json` (skema tervalidasi).
-4. **Sumber asli:** `source_original.pdf` / `sembako_full_text.txt`.
-5. **Versi Inggris:** folder `en/`.
+1. **Lihat situs:** buka `index.html` lalu `app.html` (atau deploy ke Vercel).
+2. **Recall cepat:** baca `MEMORY.md` (seluruh angka + strategi dalam 17 bagian).
+3. **Pendalaman:** `ANALYSIS.md` → `ADDENDUM.md` → `UX_RESEARCH.md`.
+4. **Eksekusi produk:** `MVP_SPEC.md` (spesifikasi lengkap) + `PITCH_DECK.html`.
+5. **Penggunaan programatik:** parsing `facts.json` (skema tervalidasi).
+6. **Sumber asli:** `source_original.pdf` / `sembako_full_text.txt`.
+7. **Versi Inggris:** folder `en/`.
 
 ## 📌 Status
 
 - Riset meja (desk research): **selesai** untuk pasar, kompetitor, konsumen, teknologi, hukum, finansial, dan UX (per 12 Des 2026).
+- Spesifikasi MVP: **selesai** (`MVP_SPEC.md` 19 bagian).
+- Situs demo: **selesai** (landing + aplikasi interaktif, siap Vercel).
 - Sisa ketidakpastian memerlukan **riset primer** (pilot): WTP konsumen, CAC/LTV/retensi aktual, cakupan SKU/format struk, kesediaan mitra, opini hukum.
-- Langkah berikutnya: **design system & prototipe Figma** berdasarkan `MVP_SPEC.md` §11 dan `UX_RESEARCH.md` §6–7 (spesifikasi MVP telah selesai — lihat `MVP_SPEC.md`).
+- Langkah berikutnya: **design system & prototipe Figma** berdasarkan `MVP_SPEC.md` §11 dan `UX_RESEARCH.md` §6–7.
+
