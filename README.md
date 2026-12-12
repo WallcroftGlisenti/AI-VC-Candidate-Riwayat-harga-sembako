@@ -13,6 +13,8 @@ Ruang kerja riset pasar & produk untuk **"Smart Sembako Tracker"** — layanan p
 | **`ANALYSIS.md`** | 25,7 KB | Analisis mendalam atas laporan riset pasar 20 halaman (2026) — tabel uji fakta dengan status verifikasi, kritik per bagian, verifikasi eksternal (APJII, BPS, CNBC, DataReportal), interpretasi strategis, dan panduan build-vs-partner. |
 | **`ADDENDUM.md`** | 24,3 KB | Riset lanjutan penambal celah — kompetitor yang terlewat (Snapcart, lanskap app store, iPrice/Priceza, Astro, Kopdes), snapshot pasar live Des 2026, ekonomi kanal, model finansial & unit economics, kelayakan teknis (OCR/SKU), hukum (UU PDP + PP 33/2026), benchmark monetisasi, lanskap pendanaan, register risiko yang diperluas, dan **sertifikasi kelengkapan riset**. |
 | **`UX_RESEARCH.md`** | 42,1 KB | Metodologi ilmiah & basis bukti untuk UX situs layanan — paradigma riset, hierarki bukti, instrumen pengukuran (SUS/SEQ/HEART), standar desain eksperimen, dua belas hukum situs efektif berbasis bukti, bukti domain (price comparison/grocery/receipt apps), model keefektifan UX berbobot, blueprint desain, anggaran performa/aksesibilitas, dan rencana validasi & eksperimentasi lengkap. |
+| **`MVP_SPEC.md`** | ~30 KB | **Spesifikasi MVP lengkap (v1.0, 12 Des 2026)** — tujuan & KPI gerbang, ruang lingkup P0/P1/P2, user stories + kriteria terima, 9 kebutuhan fungsional (FR-01..09), alur pengguna, arsitektur informasi & layar, NFR (performa WCAG 2.2, keamanan, privasi UU PDP), model data & taksonomi SKU, usulan stack teknologi, standar desain & arsitektur kepercayaan, taksonomi analitik, rencana peluncuran & milestone M0–M6, rencana pengujian & validasi, risiko MVP, tim & anggaran, dan launch checklist. |
+
 | **`MEMORY.md`** | 18,3 KB | "Kartu memori" terpadat — seluruh angka kunci, peta kompetitor, benchmark, GTM, risiko, plus sorotan addendum dan UX (17 bagian). Referensi untuk sesi mendatang. |
 | **`facts.json`** | 16,1 KB | Fakta terstruktur yang dapat dibaca mesin (JSON tervalidasi, 22 kunci top-level): pasar, inflasi, digital, konsumen, kompetitor, analisis celah, TAM/SAM/SOM, GTM, monetisasi, risiko, delta verifikasi, data addendum, standar riset UX. |
 | **`sembako_full_text.txt`** | 20,7 KB | Teks lengkap hasil ekstraksi PDF asli 20 halaman (seluruh bagian, bahasa Indonesia). |
@@ -44,4 +46,4 @@ Ruang kerja riset pasar & produk untuk **"Smart Sembako Tracker"** — layanan p
 
 - Riset meja (desk research): **selesai** untuk pasar, kompetitor, konsumen, teknologi, hukum, finansial, dan UX (per 12 Des 2026).
 - Sisa ketidakpastian memerlukan **riset primer** (pilot): WTP konsumen, CAC/LTV/retensi aktual, cakupan SKU/format struk, kesediaan mitra, opini hukum.
-- Langkah berikutnya: spesifikasi MVP & design system berdasarkan `UX_RESEARCH.md` §6–7.
+- Langkah berikutnya: **design system & prototipe Figma** berdasarkan `MVP_SPEC.md` §11 dan `UX_RESEARCH.md` §6–7 (spesifikasi MVP telah selesai — lihat `MVP_SPEC.md`).
