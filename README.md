@@ -2,7 +2,9 @@
 
 Ruang kerja riset pasar & produk untuk **"Smart Sembako Tracker"** — layanan pelacakan dan perbandingan riwayat harga bahan pokok (sembako) lintas warung kelontong, pasar tradisional, minimarket, supermarket, dan e-grocery.
 
-> **🌐 Situs demo interaktif:** `index.html` (landing) + `app.html` (aplikasi demo) — siap deploy ke **Vercel** tanpa konfigurasi build (static site).
+> **🌐 Situs demo interaktif:** [`index.html`](index.html) (landing) + [`app.html`](app.html) (aplikasi demo) — **live di Vercel:**
+> - 🚀 Production: **https://sembako-tracker.vercel.app**
+> - 📦 Repo terhubung → **setiap push ke `main` otomatis ter-deploy** (preview deployment untuk setiap PR)
 >
 > **Catatan:** `source_original.pdf` adalah karya penulis repositori ini dan dipublikasikan secara terbuka — tidak lagi berstatus rahasia. Versi bahasa Inggris dari seluruh dokumen riset tersedia di folder [`en/`](en/).
 
@@ -19,14 +21,25 @@ Ruang kerja riset pasar & produk untuk **"Smart Sembako Tracker"** — layanan p
 | **`vercel.json`** | Konfigurasi Vercel — clean URLs + header keamanan. |
 | **`favicon.svg`** | Ikon merek (keranjang + centang). |
 
-### 🚀 Deploy ke Vercel
-1. Buka [vercel.com/new](https://vercel.com/new) → import repositori ini.
-2. Framework preset: **Other** (static). Build command & output: **kosongkan**.
-3. Klik **Deploy** — selesai. Situs statis langsung tersedia (`index.html` sebagai beranda).
+### 🚀 Vercel — sudah terpasang & ter-deploy
+| Item | Nilai |
+|---|---|
+| **Production URL** | https://sembako-tracker.vercel.app |
+| **Deployment URL** | https://sembako-tracker-q5uvtrdzy-green-s-cool-sites.vercel.app |
+| **Project** | `green-s-cool-sites/sembako-tracker` |
+| **Git integration** | ✅ Terhubung ke repo GitHub ini |
+| **Auto-deploy** | ✅ Setiap `git push` ke `main` → production; setiap PR → preview URL |
+| **Framework preset** | Other (static — tanpa build step) |
+| **Deployment Protection** | Nonaktif (situs dapat diakses publik) |
 
-Atau via CLI: `npx vercel --prod` di root repo.
+**Cara update situs:** cukup `git push` — Vercel otomatis build & deploy (±10–30 detik). Cek status: `vercel ls`.
+
+**Deploy manual (opsional):** `vercel --prod --yes` di root repo.
 
 > ⚠️ Semua harga & toko di demo adalah **data ilustrasi** (berbasis riset Des 2026) — bukan data live. Label "Demo · Data ilustrasi" ditampilkan di aplikasi.
+
+### 🧪 Pengujian
+Uji otomatis (jsdom) tersedia di `tests/` — lihat [`tests/README.md`](tests/README.md). Status: **semua uji lulus (0 error runtime)**.
 
 
 ---

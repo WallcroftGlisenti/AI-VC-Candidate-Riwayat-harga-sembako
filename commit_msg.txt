@@ -1,0 +1,1 @@
+fix: demo berfungsi penuh (rename history ke priceHistory, grafik dirender setelah panel visible) + uji jsdom + .gitignore + README URL live

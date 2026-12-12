@@ -26,7 +26,7 @@ function seededRandom(seed) {
 }
 
 /* ---------- Riwayat harga (deterministik) ---------- */
-function history(sku, days) {
+function priceHistory(sku, days) {
   const rand = seededRandom(sku.id.split('').reduce((a, c) => a + c.charCodeAt(0), 0) * 31 + days);
   const arr = [];
   let v = 1;
@@ -121,7 +121,7 @@ function selectSku(sku) {
   $('skuSub').textContent = `per ${sku.unit} · ${sku.stores.length} toko · sumber: komunitas & struk (demo)`;
   $('skuPrice').textContent = rupiah(sku.price);
   const deltaEl = $('skuDelta');
-  const h = history(sku, 30);
+  const h = priceHistory(sku, 30);
   const change = ((h[h.length - 1] - h[0]) / h[0]) * 100;
   deltaEl.textContent = `${change >= 0 ? '▲' : '▼'} ${Math.abs(change).toFixed(1)}% (30 hari)`;
   deltaEl.classList.toggle('down', change < 0);
@@ -140,14 +140,14 @@ function selectSku(sku) {
         <div class="st-price"><b>${rupiah(price)}</b><small>/ ${sku.unit}</small></div>
       </div>`).join('');
 
-  renderChart();
   showPanel('skuPanel');
+  requestAnimationFrame(() => renderChart());
 }
 
 /* ---------- Grafik ---------- */
 function renderChart() {
   const sku = state.sku; if (!sku) return;
-  const data = history(sku, state.range);
+  const data = priceHistory(sku, state.range);
   const W = 900, H = 240, padX = 10, padY = 22;
   const n = data.length;
   const min = Math.min(...data), max = Math.max(...data);
@@ -174,10 +174,16 @@ function renderChart() {
   line.setAttribute('d', d);
   area.setAttribute('d', d + ` L ${x(n - 1)} ${H - padY} L ${x(0)} ${H - padY} Z`);
 
-  const len = line.getTotalLength();
+  let len = 0;
+  try { len = line.getTotalLength() || 0; } catch (err) { len = 0; }
   line.style.transition = 'none';
-  line.style.strokeDasharray = len;
-  line.style.strokeDashoffset = len;
+  if (len > 0) {
+    line.style.strokeDasharray = len;
+    line.style.strokeDashoffset = len;
+  } else {
+    line.style.strokeDasharray = 'none';
+    line.style.strokeDashoffset = 0;
+  }
   area.style.opacity = 0;
   requestAnimationFrame(() => {
     line.style.transition = 'stroke-dashoffset 1.2s cubic-bezier(.22,.61,.36,1)';
