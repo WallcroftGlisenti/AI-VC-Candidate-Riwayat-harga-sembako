@@ -1,172 +1,172 @@
-# MEMORY CARD — Riset Pasar: Riwayat Harga Sembako Indonesia (2026)
+# KARTU MEMORI — Riset Pasar: Riwayat Harga Sembako Indonesia (2026)
 
-> Memorized from: *Riset Pasar — Riwayat Harga Sembako Indonesia*, 20 pp., 23 Nov 2026, "Rahasia" (Indonesian, pitch-grade). Original PDF: `C:\Users\Irma Janu\AppData\Local\Cline\sembako_research\source_original.pdf`. Full text: `sembako_full_text.txt`. Deep analysis: `ANALYSIS.md`. Structured data: `facts.json`.
-> When the user says "the sembako research", this card is the reference. All figures below are as reported in the PDF unless flagged.
+> Dimemorikan dari: *Riset Pasar — Riwayat Harga Sembako Indonesia*, 20 hlm., 23 Nov 2026, "Rahasia" (Bahasa Indonesia, kualitas pitch). PDF asli: `C:\Users\Irma Janu\AppData\Local\Cline\sembako_research\source_original.pdf`. Teks lengkap: `sembako_full_text.txt`. Analisis mendalam: `ANALYSIS.md`. Data terstruktur: `facts.json`.
+> Saat pengguna menyebut "riset sembako", kartu ini adalah rujukannya. Semua angka di bawah sesuai laporan kecuali ditandai.
 
-## 1. Identity of the research
-- **Purpose:** make the case for a **"Smart Sembako Tracker"** — app to track & compare staple-food (sembako) price history across warung kelontong, traditional markets, minimarkets/supermarkets and e-grocery.
-- **Core claim:** **No integrated, large-scale commercial app in Indonesia compares sembako prices in real time across traditional and modern retail — despite ~58% of consumers actively seeking it. (The "0" comparator is the whole opportunity.)**
-- **Scope note:** "sembako" extended beyond the classic 9 staples to include shallots/garlic, chili, wheat flour, soybeans (the most volatile).
+## 1. Identitas riset
+- **Tujuan:** membangun kasus untuk **"Smart Sembako Tracker"** — aplikasi pelacak & pembanding riwayat harga bahan pokok (sembako) lintas warung kelontong, pasar tradisional, minimarket/supermarket, dan e-grocery.
+- **Klaim inti:** **Tidak ada aplikasi komersial terpadu berskala besar di Indonesia yang membandingkan harga sembako real-time lintas ritel tradisional dan modern — meskipun ~58% konsumen aktif mencarinya. ("0" pembanding adalah seluruh peluangnya.)**
+- **Catatan cakupan:** "sembako" diperluas melampaui 9 bahan pokok klasik mencakup bawang merah/putih, cabai, tepung terigu, kedelai (yang paling volatil).
 
-## 2. The 10 numbers to never forget
-| # | Metric | Value |
+## 2. Sepuluh angka yang wajib diingat
+| # | Metrik | Nilai |
 |---|---|---|
-| 1 | Indonesia grocery market 2025 | **~$101–102B** (Traditional ~$77B/55–67%; Modern ~$24B/25–30%; E-grocery ~$5B/~5%), ~5% YoY |
-| 2 | Volatile food inflation 2025 | **6.21%** (vs headline IHK 2.92% → "inflation paradox") |
-| 3 | Active warung kelontong | **~3.9M** (down from 6.1M in 2007) |
-| 4 | Value shoppers | **71%** (YouGov APAC Grocery Retail 2025) |
-| 5 | Actively seek/use price comparison | **58%** |
-| 6 | Internet penetration 2025 | **80.66%** (229.4M users; urban 84.5%, rural 77%; Gen Z/Millennial 89%; 7h22m online/day; 356M mobile connections) |
-| 7 | Modern retail footprint | Alfamart+Indomaret **44,000–50,000+ gerai** (external check Feb 2026: 44,366) |
-| 8 | Inflation 2024 | IHK 1.57% end-2024; volatile food ~0.12% end-2024; Q1-2024 volatile food peak **8–10%** (El Niño + Lebaran) |
-| 9 | TAM / SAM / SOM | **282M** grocery consumers / **160–180M** internet×buyer / **25–40M** early-adopter digital |
-| 10 | Feasibility winners (of 20) | Receipt Scanner+Price History **16**, Promo Aggregator 14, Crowd DB 13, Q-commerce 13, B2B SaaS warung 12, Full API 8 |
+| 1 | Pasar grocery Indonesia 2025 | **~$101–102 M** (Tradisional ~$77 M/55–67%; Modern ~$24 M/25–30%; E-grocery ~$5 M/~5%), ~5% YoY |
+| 2 | Inflasi pangan bergejolak 2025 | **6,21%** (vs IHK headline 2,92% → "paradoks inflasi") |
+| 3 | Warung kelontong aktif | **~3,9 jt** (turun dari 6,1 jt pada 2007) |
+| 4 | Value shopper | **71%** (YouGov APAC Grocery Retail 2025) |
+| 5 | Aktif mencari/memakai pembanding harga | **58%** |
+| 6 | Penetrasi internet 2025 | **80,66%** (229,4 jt pengguna; urban 84,5%, rural 77%; Gen Z/Milenial 89%; 7j22m online/hari; 356 jt koneksi mobile) |
+| 7 | Jejak ritel modern | Alfamart+Indomaret **44.000–50.000+ gerai** (cek eksternal Feb 2026: 44.366) |
+| 8 | Inflasi 2024 | IHK 1,57% akhir-2024; pangan bergejolak ~0,12% akhir-2024; puncak pangan bergejolak Q1-2024 **8–10%** (El Niño + Lebaran) |
+| 9 | TAM / SAM / SOM | **282 jt** konsumen grocery / **160–180 jt** internet×pembeli / **25–40 jt** early adopter digital |
+| 10 | Pemenang kelayakan (dari 20) | Receipt Scanner+Price History **16**, Promo Aggregator 14, Crowd DB 13, Q-commerce 13, B2B SaaS warung 12, Full API 8 |
 
-## 3. Six pain points → six features (the product DNA)
-1. Information asymmetry (PIHPS/SP2KP = macro averages, not per-store, not real-time) → **AI receipt scanner**
-2. Source fragmentation (WhatsApp, medsos, 4–5 retailer apps, news, promo catalogs) → **unified aggregator**
-3. Geographic disparity (chili 2–5× Jakarta vs Papua; non-Java un-digitized) → **geo-localized pricing**
-4. Hidden shrinkflation (same price, smaller pack) → **price-per-unit auto-calc**
-5. Digital divide (low-income/elderly least served) → **simple UI**
-6. Complex supply chain (5–6 intermediary layers) → **crowd-sourced community data**
+## 3. Enam pain point → enam fitur (DNA produk)
+1. Asimetri informasi (PIHPS/SP2KP = rata-rata makro, bukan per-toko, tidak real-time) → **AI receipt scanner**
+2. Fragmentasi sumber (WhatsApp, medsos, 4–5 aplikasi ritel, berita, katalog promo) → **agregator terpadu**
+3. Disparitas geografis (cabai 2–5× Jakarta vs Papua; non-Jawa belum digital) → **geo-localized pricing**
+4. Shrinkflation tersembunyi (harga sama, kemasan lebih kecil) → **price-per-unit auto-calc**
+5. Kesenjangan digital (berpenghasilan rendah/lansia paling tidak terlayani) → **UI sederhana**
+6. Rantai pasok kompleks (5–6 lapis perantara) → **data komunitas crowd-sourced**
 
-## 4. Commodity price facts (2024–2025, indicative)
-- **Beras:** Q1–Q2 2024 sharp spike; GKP Rp6.8–7k/kg (above HPP); 2025 stable-high with new HET. Volatility HIGH.
-- **Bawang merah:** Apr 2024 ~Rp70k/kg (Java floods); 2025 cumulative +16%+. VERY HIGH.
-- **Cabai:** main volatile-food driver; Rp60–80k+/kg at peaks. EXTREME.
-- **Minyak goreng:** stable, Minyakita at HET; minor premium-pack tweaks. LOW.
-- **Telur:** Rp26–28k/kg seasonal. MEDIUM. **Ayam:** Rp35–41k/kg, up at HBKN. MEDIUM.
-- Insight: HET items (rice, oil) = trust anchor; chili/shallots = daily habit driver.
+## 4. Fakta harga komoditas (2024–2025, indikatif)
+- **Beras:** lonjakan tajam Q1–Q2 2024; GKP Rp6,8–7 rb/kg (di atas HPP); 2025 stabil-tinggi dengan HET baru. Volatilitas TINGGI.
+- **Bawang merah:** Apr 2024 ~Rp70 rb/kg (banjir Jawa); 2025 kumulatif +16%+. SANGAT TINGGI.
+- **Cabai:** pendorong utama pangan bergejolak; Rp60–80 rb+/kg saat puncak. EKSTREM.
+- **Minyak goreng:** stabil, Minyakita sesuai HET; penyesuaian kecil kemasan premium. RENDAH.
+- **Telur:** Rp26–28 rb/kg musiman. SEDANG. **Ayam:** Rp35–41 rb/kg, naik saat HBKN. SEDANG.
+- Wawasan: item HET (beras, minyak) = anchor kepercayaan; cabai/bawang = pendorong kebiasaan harian.
 
-## 5. Competitor map (who exists, why they don't solve it)
-- **Gov:** PIHPS/hargapangan.id (BI+Kemendag; daily, province/city, aggregates, poor UX); SP2KP (Kemendag; price+stock, disparity maps, not real-time); Panel Harga (Bapanas; producer→consumer, daily, impractical UI).
-- **Retailer walled gardens:** KlikIndomaret, Alfagift, Hypermart Online, Super Indo App → own prices only.
-- **E-grocery/q-commerce:** Sayurbox (farm-to-table, competitive fresh), TaniHub (B2C+B2B), Astro (15-min, premium markup), Pasarnow (Jabodetabek/Bandung/Sby).
+## 5. Peta kompetitor (siapa yang ada, mengapa mereka tidak menyelesaikannya)
+- **Pemerintah:** PIHPS/hargapangan.id (BI+Kemendag; harian, provinsi/kota, agregat, UX buruk); SP2KP (Kemendag; harga+stok, peta disparitas, tidak real-time); Panel Harga (Bapanas; produsen→konsumen, harian, UI tidak praktis).
+- **Walled garden peritel:** KlikIndomaret, Alfagift, Hypermart Online, Super Indo App → harga sendiri saja.
+- **E-grocery/q-commerce:** Sayurbox (farm-to-table, segar kompetitif), TaniHub (B2C+B2B), Astro (15 menit, markup premium), Pasarnow (Jabodetabek/Bandung/Sby).
 - **B2B warung:** AYO Toko (SRC), Mitra Bukalapak, Mitra Tokopedia, SuperApp/Mitra Warga.
-- **External additions (not in PDF):** marketplace search (Shopee/Tokopedia), daily "Harga Sembako Hari Ini" news roundups (detik/Kompas) = demand evidence; Kopdes Merah Putih (~80k village co-ops) — 2025–26 channel; Warung Madura chains.
+- **Tambahan eksternal (tidak di PDF):** pencarian marketplace (Shopee/Tokopedia), roundup berita harian "Harga Sembako Hari Ini" (detik/Kompas) = bukti permintaan; Kopdes Merah Putih (~80 rb koperasi desa) — kanal 2025–26; jaringan Warung Madura.
 
-## 6. Gap analysis (what's missing vs. available)
-❌ multi-store per-item comparison · ❌ per-store price history · ❌ cheapest-basket store rec · ❌ price-drop alerts · ❌ warung-vs-swalayan comparison · ⚠️ promo checking (partial) · ✅ national/regional averages (gov).
+## 6. Analisis celah (apa yang hilang vs tersedia)
+❌ perbandingan multi-toko per item · ❌ riwayat harga per toko · ❌ rekomendasi toko keranjang termurah · ❌ alert penurunan harga · ❌ perbandingan warung-vs-swalayan · ⚠️ cek promo (parsial) · ✅ rata-rata nasional/regional (pemerintah).
 
-## 7. Global benchmarks & lessons
-| Model | Example | Status | Lesson |
+## 7. Benchmark global & pelajaran
+| Model | Contoh | Status | Pelajaran |
 |---|---|---|---|
-| Whole-basket comparator | mySupermarket (UK 2006–2020) | CLOSED | Don't depend on retailer data feeds |
-| Whole-basket live | Basket (US), Trolley.co.uk | active, hard to scale | Scraping costly; retailers block bots |
-| Flyer aggregator | Flipp (N. America) | big success | Work WITH retailers |
-| Receipt scanner/AI | Groceries Tracker, CartLens | rising | Consumer-sourced data, no API needed |
-| Q-commerce comparator | Quick Compare, Comparify (India) | developing | Fits urban Indonesia |
-| **Winner for RI** | **Receipt scanning + crowd-sourcing** | — | No retailer cooperation, covers warung, real transactions, high accuracy |
+| Pembanding keranjang penuh | mySupermarket (Inggris 2006–2020) | TUTUP | Jangan bergantung feed data peritel |
+| Keranjang live | Basket (AS), Trolley.co.uk | aktif, sulit skala | Scraping mahal; peritel blokir bot |
+| Aggregator flyer | Flipp (Amerika Utara) | sukses besar | Bekerja DENGAN peritel |
+| Receipt scanner/AI | Groceries Tracker, CartLens | naik | Data dari konsumen, tanpa API |
+| Pembanding Q-commerce | Quick Compare, Comparify (India) | berkembang | Cocok urban Indonesia |
+| **Pemenang untuk RI** | **Receipt scanning + crowd-sourcing** | — | Tanpa kerja sama peritel, mencakup warung, transaksi riil, akurasi tinggi |
 
-Resistance matrix: Flipp (low resistance/promo-only); Basket-live (high/fluctuating); CartLens receipt (low/very high accuracy = **optimal RI**); Quick Compare (medium/high, urban).
+Matriks resistensi: Flipp (resistensi rendah/hanya promo); Basket-live (tinggi/fluktuatif); CartLens receipt (rendah/akurasi sangat tinggi = **optimal RI**); Quick Compare (sedang/tinggi, urban).
 
-## 8. Consumer behavior (YouGov APAC Grocery Retail 2025)
-- Saving playbook: cut instant food/snacks → cut protein frequency → brand downgrade → promo hunt via digital → hybrid channels.
-- "**Selective saving**" anomaly: strict on staples, splurges on lifestyle/viral premium. Staples brand loyalty thin → every purchase = conversion opportunity. 71% buy only what's needed; 63% use supermarket apps; 59% use lists; 58% use comparison apps.
-- ⚠️ Internal wording drift: p.2 says "58% actively seeking", p.14 says "58% use comparison apps" — treat as intent signal; validate in MVP.
+## 8. Perilaku konsumen (YouGov APAC Grocery Retail 2025)
+- Playbook hemat: kurangi makanan instan/snack → kurangi frekuensi protein → downgrade merek → berburu promo digital → kanal hybrid.
+- Anomali "**hemat selektif**": ketat pada sembako, boros pada lifestyle/premium viral. Loyalitas merek sembako tipis → setiap pembelian = peluang konversi. 71% hanya beli yang perlu; 63% pakai aplikasi supermarket; 59% pakai daftar; 58% pakai aplikasi pembanding.
+- ⚠️ Pergeseran penulisan internal: hlm. 2 "58% aktif mencari", hlm. 14 "58% memakai aplikasi pembanding" — perlakukan sebagai sinyal niat; validasi di MVP.
 
-## 9. Government & policy tailwinds
-PIHPS + SP2KP + Panel Harga → GNPIP (BI food-inflation program). PP 29/2021 retail zoning (warung–minimarket coexistence) · warung digitalization programs · QRIS micro-merchants · SPHP & Minyakita price benchmarks · 2025–2027 inflation roadmap (transparency focus). 2026 additions: Kemkomdigi delivery price-transparency rule in drafting (Oct 2026); Kopdes rollout; rupiah weakness pressuring imported staples (wheat/soy) — Kompas Mar 2026.
+## 9. Pemerintah & tailwind kebijakan
+PIHPS + SP2KP + Panel Harga → GNPIP (program inflasi pangan BI). PP 29/2021 zonasi ritel (koeksistensi warung–minimarket) · program digitalisasi warung · QRIS mikro-merchant · benchmark SPHP & Minyakita · peta jalan inflasi 2025–2027 (fokus transparansi). Tambahan 2026: aturan transparansi harga pengiriman Kemkomdigi dalam penyusunan (Okt 2026); gelar Kopdes; pelemahan rupiah menekan bahan impor (gandum/kedelai) — Kompas Mar 2026.
 
-## 10. SWOT (compressed)
-- **S:** no direct competitor; demand-ready (58%); receipt-scan bypasses retailers; mobile-first.
-- **W:** traditional data hard; high acquisition cost; extreme regional fragmentation; needs big DB.
-- **O:** high food inflation → demand; gov digitalization; Gen Z 89%; e-grocery/QRIS boom.
-- **T:** retailer transparency refusal; mySupermarket precedent; monetization hard (users expect free); super-apps can enter anytime.
+## 10. SWOT (ringkas)
+- **S:** tanpa kompetitor langsung; demand siap (58%); receipt-scan menghindari peritel; mobile-first.
+- **W:** data tradisional sulit; biaya akuisisi tinggi; fragmentasi regional ekstrem; butuh DB besar.
+- **O:** inflasi pangan tinggi → demand; digitalisasi pemerintah; Gen Z 89%; e-grocery/QRIS booming.
+- **T:** penolakan transparansi peritel; preseden mySupermarket; monetisasi sulit (pengguna berharap gratis); super-app bisa masuk kapan saja.
 
-## 11. Product & GTM (as recommended)
-- **Product "Smart Sembako Tracker":** (1) AI receipt scanner any store; (2) personal price history; (3) community crowd-sourcing; (4) smart alerts on nearby price drops; (5) basket comparison (cheapest store).
-- **Personas:** 🥇 urban housewives 25–45, price-sensitive, shop 2–3×/week; 🥈 students/young workers (gamification); 🥉 warung owners/UMKM (B2B).
-- **Phases:** F1 0–6 mo: MVP receipt scanner, Jakarta/Surabaya/Bandung, 10k early adopters, PIHPS seed. F2 6–18 mo: community scale, PIHPS + promo catalogs, alerts + basket compare, affiliate + brand partnerships. F3 18–36 mo: tier-2/3 cities, B2B analytics, warung/e-grocery partnerships, white-label Pemda.
-- **Monetization:** freemium ★★ (F1) · affiliate ★★★ (F2) · **B2B data & analytics ★★★★★ (F2–3, main)** · brand partnerships ★★★★ · gov white-label ★★★.
+## 11. Produk & GTM (sesuai rekomendasi)
+- **Produk "Smart Sembako Tracker":** (1) AI receipt scanner toko mana pun; (2) riwayat harga pribadi; (3) crowd-sourcing komunitas; (4) alert pintar penurunan harga terdekat; (5) perbandingan keranjang (toko termurah).
+- **Persona:** 🥇 ibu rumah tangga urban 25–45, sensitif harga, belanja 2–3×/minggu; 🥈 mahasiswa/pekerja muda (gamifikasi); 🥉 pemilik warung/UMKM (B2B).
+- **Fase:** F1 0–6 bln: MVP receipt scanner, Jakarta/Surabaya/Bandung, 10 rb early adopter, seed PIHPS. F2 6–18 bln: skala komunitas, PIHPS + katalog promo, alert + basket compare, affiliate + brand partnership. F3 18–36 bln: kota tier-2/3, B2B analytics, kemitraan warung/e-grocery, white-label Pemda.
+- **Monetisasi:** freemium ★★ (F1) · affiliate ★★★ (F2) · **B2B data & analytics ★★★★★ (F2–3, utama)** · brand partnership ★★★★ · white-label pemerintah ★★★.
 
-## 12. Risk register (report's own)
-| Risk | P × I | Mitigation |
+## 12. Register risiko (milik laporan)
+| Risiko | P × D | Mitigasi |
 |---|---|---|
-| Retailer blocks transparency | H×H | Receipt scanning (consumer-side data) |
-| Cold start (empty DB) | H×H | PIHPS seed + gamified early contributors |
-| Monetization difficulty | M×H | B2B pivot early; freemium+affiliate hybrid |
-| Crowd accuracy | M×M | AI verification + moderation + reputation |
-| Big competitor entry | M×H | First-mover + community/data moat |
-| Data-privacy regulation | L×M | Compliance-by-design; anonymization |
+| Peritel blokir transparansi | T×T | Receipt scanning (data sisi konsumen) |
+| Cold start (DB kosong) | T×T | Seed PIHPS + kontributor awal bergamifikasi |
+| Monetisasi sulit | S×T | Pivot B2B awal; hybrid freemium+affiliate |
+| Akurasi crowd | S×S | Verifikasi AI + moderasi + skor reputasi |
+| Masuknya kompetitor besar | S×T | First-mover + moat komunitas/data |
+| Regulasi privasi data | R×S | Kepatuhan by design; anonimisasi |
 
-mySupermarket lessons: ❌ no reliance on retailer feeds; ❌ no affiliate-only revenue; ✅ independent data (receipts, crowds); ✅ B2B diversification early; ✅ work with ecosystem.
+Pelajaran mySupermarket: ❌ tanpa ketergantungan feed peritel; ❌ tanpa pendapatan affiliate-saja; ✅ data independen (struk, crowd); ✅ diversifikasi B2B awal; ✅ bekerja dengan ekosistem.
 
-## 13. Verdict (report)
-Strong demand + real gap + adequate infrastructure + policy support → **timing optimal 2026–2027**.
+## 13. Vonis (laporan)
+Demand kuat + celah nyata + infrastruktur memadai + dukungan kebijakan → **timing optimal 2026–2027**.
 
-## 14. My (Cline) verification deltas — apply these corrections when reusing
-- ✅ Verified: APJII 80.66% (Kompas 6 Aug 2025); BPS Dec-2025 IHK 2.92% (official, 5 Jan 2026); 44,366 Alfamart+Indomaret gerai (CNBC 27 Feb 2026); mySupermarket 2006→1 Mar 2020 (Wikipedia; closure nuance = Sainsbury's acquisition 2019 + strategy shift, not simply "retailers pulled feeds"); no dominant integrated comparator found in Dec-2026 scan.
-- ⚠️ Fix before investor use: "$101 M" → **$101B**; components sum $106B ≠ $101–102B; $77B implies ~76% share, conflicting with "55–67%" — reconcile to one source. 58%/71% YouGov stats = single-source, intent-level. TAM/SAM/SOM's 25–40M SOM is ambitious; re-cut for fundraising. Report lacks financial model, SKU/data architecture, CAC/LTV, compliance (UU PDP 27/2022).
-- 📌 External opportunities not in PDF: Kopdes Merah Putih (~80k outlets) as channel/white-label; Kemkomdigi delivery-price transparency rule; Warung Madura networks; rupiah-driven imported inflation (wheat/soy) as demand driver.
+## 14. Delta verifikasi saya (Cline) — terapkan koreksi ini saat menggunakan ulang
+- ✅ Terverifikasi: APJII 80,66% (Kompas 6 Agu 2025); BPS IHK Des-2025 2,92% (resmi, 5 Jan 2026); 44.366 gerai Alfamart+Indomaret (CNBC 27 Feb 2026); mySupermarket 2006→1 Mar 2020 (Wikipedia; nuansa penutupan = akuisisi Sainsbury's 2019 + pergeseran strategi, bukan sekadar "peritel menarik feed"); tidak ada pembanding terpadu dominan dalam pemindaian Des-2026.
+- ⚠️ Perbaiki sebelum dipakai ke investor: "$101 M" → **$101 miliar**; komponen berjumlah $106 M ≠ $101–102 M; $77 M menyiratkan porsi ~76%, bertentangan dengan "55–67%" — rekonsiliasi ke satu sumber. Statistik YouGov 58%/71% = sumber tunggal, level niat. SOM 25–40 jt ambisius; potong ulang untuk fundraising. Laporan melewatkan: model finansial, arsitektur SKU/data, CAC/LTV, kepatuhan (UU PDP 27/2022).
+- 📌 Peluang eksternal tak ada di PDF: Kopdes Merah Putih (~80 rb gerai) sebagai kanal/white-label; aturan transparansi harga pengiriman Kemkomdigi; jaringan Warung Madura; inflasi impor akibat rupiah (gandum/kedelai) sebagai pendorong permintaan.
 
-## 15. Ready-to-use elevator pitch (derived)
-> "Sembako prices are scattered across warung, pasar, minimarket apps and government portals that only publish averages. We build the first price-history and comparison layer for Indonesia's $100B+ grocery market: users scan receipts, the community fills the gaps, and our AI normalizes every SKU into a living price map — so households always know where their basket is cheapest, and brands/retailers finally see real shelf prices in real time. No retailer cooperation required."
+## 15. Elevator pitch siap pakai (turunan)
+> "Harga sembako tersebar di warung, pasar, aplikasi minimarket, dan portal pemerintah yang hanya menerbitkan rata-rata. Kami membangun lapisan riwayat & perbandingan harga pertama untuk pasar grocery Indonesia $100 M+: pengguna memindai struk, komunitas mengisi celah, dan AI kami menormalisasi setiap SKU menjadi peta harga hidup — sehingga rumah tangga selalu tahu di mana keranjangnya termurah, dan merek/peritel akhirnya melihat harga rak riil secara real-time. Tanpa perlu kerja sama peritel."
 
-## 16. ADDENDUM HIGHLIGHTS (extended research, 12 Dec 2026 — see ADDENDUM.md)
+## 16. SOROTAN ADDENDUM (riset lanjutan, 12 Des 2026 — lihat ADDENDUM.md)
 
-### 16.1 New competitor findings (biggest delta from the PDF)
-- **Snapcart** (the missed incumbent): Indonesian **receipt-scanning consumer panel + B2B shopper data**; services TASC (surveys/crowdsourcing), OPTI (offline purchase tracking), CART (retail tracking); clients incl. Nestlé, Wardah, L'Oréal (site, Dec 2026). **Proves the receipt→data→B2B model works**; not a consumer price comparator. Potential partner/acquirer; watch for consumer-comparator pivot.
-- **Play Store scan ("harga sembako", Dec 2026):** 14 apps — static price directories (Daftar Harga Sembako 4.6, Harga Sembako Provinsi 3.9), gov apps (BI 3.7, Bapanas 2.6 — poor UX), B2B grosir apps, Hargapedia (Malaysia, general comparison 3.9), PriceSnap (price-list builder 4.8). **No integrated cross-store sembako comparator exists** — gap confirmed at app-store level.
-- **iPrice / Priceza:** legacy, only 2018-era coverage; no current grocery presence → low threat.
-- **Astro:** won **Google Play Best of 2026** (Nov 2026) — q-commerce strong; potential data source/partner.
-- **GetPlus:** Indonesia's first AI retail media network (Jan 2024) — retail-media monetization signal.
-- **Kopdes Merah Putih:** **31,397 built, Rp403.58B revenue** (Kumparan, 2 Dec 2026); transactions dominated by **fertilizer & sembako** (InvestorTrust, 13 Jul 2026); target ~80k — new rural channel/partner.
+### 16.1 Temuan kompetitor baru (delta terbesar dari PDF)
+- **Snapcart** (incumbent yang terlewat): **panel konsumen pemindaian struk + data shopper B2B** Indonesia; layanan TASC (survei/crowdsourcing), OPTI (pelacakan pembelian offline), CART (pelacakan ritel); klien termasuk Nestlé, Wardah, L'Oréal (situs, Des 2026). **Membuktikan model struk→data→B2B bekerja**; bukan pembanding harga konsumen. Mitra/akuisitor potensial; awasi pivot ke pembanding konsumen.
+- **Pemindaian Play Store ("harga sembako", Des 2026):** 14 aplikasi — direktori harga statis (Daftar Harga Sembako 4,6, Harga Sembako Provinsi 3,9), aplikasi pemerintah (BI 3,7, Bapanas 2,6 — UX buruk), aplikasi grosir B2B, Hargapedia (Malaysia, perbandingan umum 3,9), PriceSnap (pembuat daftar harga 4,8). **Tidak ada pembanding sembako lintas toko terpadu** — celah terkonfirmasi di level app store.
+- **iPrice / Priceza:** legacy, hanya liputan era 2018; tanpa kehadiran grocery saat ini → ancaman rendah.
+- **Astro:** meraih **Google Play Best of 2026** (Nov 2026) — q-commerce kuat; sumber data/mitra potensial.
+- **GetPlus:** jaringan retail media AI pertama Indonesia (Jan 2024) — sinyal monetisasi retail media.
+- **Kopdes Merah Putih:** **31.397 terbangun, omzet Rp403,58 M** (Kumparan, 2 Des 2026); transaksi didominasi **pupuk & sembako** (InvestorTrust, 13 Jul 2026); target ~80 rb — kanal pedesaan baru/mitra.
 
-### 16.2 Live market proof (Dec 2026)
-- **Chili: Rp105,900/kg** nationally (Bloomberg Technoz, 12 Dec 2026), **Rp120,000/kg Mamuju** (Kompas, 8 Dec 2026) — EXTREME volatility live.
-- **Rice +13.01% YoY** (1 Dec 2026); Bulog preparing **400,000 tons** for Nataru (Kompas, 10 Dec 2026).
-- **Inflation:** 2.23% YoY Oct 2026 (Bloomberg Technoz) — headline contained, food hot.
-- **Digital 2026 (DataReportal):** 230M internet users, 80.5%, 331M mobile connections, 180M social identities, pop 286M, 60% urban.
-- **QRIS: 65.77M users, 44.86M merchants** (ANTARA, Aug 2026); transactions **+75.80%** Q3 2026.
-- **Funding:** Rp7.02T YTD 2026, investors selective (youngster.id); eFishery overhang.
+### 16.2 Bukti pasar live (Des 2026)
+- **Cabai: Rp105.900/kg** nasional (Bloomberg Technoz, 12 Des 2026), **Rp120.000/kg Mamuju** (Kompas, 8 Des 2026) — volatilitas EKSTREM live.
+- **Beras +13,01% YoY** (1 Des 2026); Bulog menyiapkan **400.000 ton** untuk Nataru (Kompas, 10 Des 2026).
+- **Inflasi:** 2,23% YoY Okt 2026 (Bloomberg Technoz) — headline terkendali, pangan panas.
+- **Digital 2026 (DataReportal):** 230 jt pengguna internet, 80,5%, 331 jt koneksi mobile, 180 jt identitas sosial, populasi 286 jt, 60% urban.
+- **QRIS: 65,77 jt pengguna, 44,86 jt merchant** (ANTARA, Agu 2026); transaksi **+75,80%** Q3 2026.
+- **Pendanaan:** Rp7,02 T YTD 2026, investor selektif (youngster.id); beban eFishery.
 
-### 16.3 New research artifacts added
-- **ADDENDUM.md** — 11-part deep dive: missed competitors (§1), live snapshot (§2), channel economics (§3), financial model & unit economics (§4), tech stack/OCR/SKU (§5), legal/UU PDP + PP 33/2026 (§6), monetization benchmarks (§7), funding (§8), expanded risk register 14 items (§9), updated strategy (§10), **research completeness certification (§11)**.
-- **facts.json** now includes `addendum_2026_12` and `research_completeness`.
+### 16.3 Artefak riset baru
+- **ADDENDUM.md** — pendalaman 11 bagian: kompetitor terlewat (§1), snapshot live (§2), ekonomi kanal (§3), model finansial & unit economics (§4), stack teknis/OCR/SKU (§5), hukum/UU PDP + PP 33/2026 (§6), benchmark monetisasi (§7), pendanaan (§8), register risiko 14 item (§9), strategi terbarui (§10), **sertifikasi kelengkapan riset (§11)**.
+- **facts.json** kini memuat `addendum_2026_12` dan `research_completeness`.
 
-### 16.4 Legal status update
-- **UU PDP No. 27/2022** effective since 17 Oct 2024; **PP No. 33/2026** implementing regulation in force (Hukumonline 21 Oct 2026; Kompasiana 31 Aug 2026); PDP agency formation accelerated (Bisnis Tekno 13 Sep 2026). Sanctions up to **2% annual revenue**. Build privacy-by-design: on-device OCR, PII stripping, anonymization, DPO, consent flows.
+### 16.4 Pembaruan status hukum
+- **UU PDP No. 27/2022** berlaku sejak 17 Okt 2024; **PP No. 33/2026** sebagai peraturan pelaksana berlaku (Hukumonline 21 Okt 2026; Kompasiana 31 Agu 2026); pembentukan badan PDP dipercepat (Bisnis Tekno 13 Sep 2026). Sanksi hingga **2% pendapatan tahunan**. Bangun privasi-by-design: OCR on-device, penghapusan PII, anonimisasi, DPO, alur consent.
 
-### 16.5 Completeness verdict
-All desk-researchable domains (market, competitors, consumer, prices, channels, tech, legal, monetization, funding, benchmarks, risks, GTM) are **done and documented**. Only 5 unknowns remain, all requiring primary research: consumer WTP, actual CAC/LTV/retention, SKU/receipt mix, partner willingness, legal opinion. Exact competitor roadmaps are unknowable → monitor. **Everything else is known as of 12 Dec 2026.**
+### 16.5 Vonis kelengkapan
+Semua domain yang dapat di-desk-research (pasar, kompetitor, konsumen, harga, kanal, teknis, hukum, monetisasi, pendanaan, benchmark, risiko, GTM) **selesai dan terdokumentasi**. Hanya 5 ketidakpastian tersisa, semuanya memerlukan riset primer: WTP konsumen, CAC/LTV/retensi aktual, campuran SKU/struk, kesediaan mitra, opini hukum. Roadmap kompetitor persis tak dapat diketahui → pantau. **Segala hal lainnya diketahui per 12 Des 2026.**
 
-## 17. UX RESEARCH — SCIENTIFIC STANDARDS FOR THE SERVICE WEBSITE (see UX_RESEARCH.md)
+## 17. RISET UX — STANDAR ILMIAH UNTUK SITUS LAYANAN (lihat UX_RESEARCH.md)
 
-### 17.1 The twelve evidence-backed laws (compressed)
-1. **Speed = UX:** LCP ≤2.5s, INP ≤200ms, CLS ≤0.1; 53% abandon >3s; 0.1s → +8.4% mobile retail conversions (Deloitte/Google).
-2. **50ms first impressions** (Lindgaard 2006); aesthetic–usability effect (Kurosu 1995) — visual quality changes perceived usability.
-3. **Clarity beats cleverness:** F-pattern scanning (NN/g); headings start with information words; design for scan, not read.
-4. **Fewer choices:** Hick–Hyman law; jam study 24 → 3% vs 6 → 30% (Iyengar & Lepper 2000); progressive disclosure.
-5. **Minimize interaction cost:** Fitts's law; WCAG 2.2 min target 24×24 px; use ≥48dp + thumb zones.
-6. **Respect working memory:** Miller 7±2 → Cowan 4±1; persist, autofill, never make users remember.
-7. **Trust in seconds:** 75% of credibility is design-driven (Stanford, Fogg 2003); show source, freshness, observation count, neutral ranking.
-8. **Forms kill conversion:** 70.22% avg cart abandonment (Baymard 2026); top causes: extra costs 48%, forced account 26%, no total 22%, distrust 19%.
-9. **Accessibility = reach:** 1.3B disabled (WHO); WCAG 2.2 AA / ISO 40500:2025; elderly & low-literacy are core Indonesia personas.
-10. **Mobile-first = Indonesia-first:** 230M users/80.5%; Android-dominant; data-cost sensitive; WhatsApp distribution; PWA/offline; QRIS rails.
-11. **Habits retain:** Fogg B=MAP; weekly digest + threshold alerts; savings counter; ethical gamification; notification overload is real.
-12. **No dark patterns:** 23 types (deceptive.design); especially comparison prevention, hidden costs, preselection, fake urgency — instant trust death for a comparator.
+### 17.1 Dua belas hukum berbasis bukti (ringkas)
+1. **Kecepatan = UX:** LCP ≤2,5 dtk, INP ≤200 mdtk, CLS ≤0,1; 53% pergi >3 dtk; 0,1 dtk → +8,4% konversi mobile ritel (Deloitte/Google).
+2. **Kesan pertama 50 mdtk** (Lindgaard 2006); efek estetika–kegunaan (Kurosu 1995) — kualitas visual mengubah kegunaan yang dipersepsikan.
+3. **Kejelasan mengalahkan kepintaran:** pemindaian pola F (NN/g); heading diawali kata informasi; desain untuk scan, bukan baca.
+4. **Lebih sedikit pilihan:** hukum Hick–Hyman; studi selai 24 → 3% vs 6 → 30% (Iyengar & Lepper 2000); progressive disclosure.
+5. **Minimalkan biaya interaksi:** hukum Fitts; target minimum WCAG 2.2 24×24 px; ≥48dp + zona jempol.
+6. **Hormati memori kerja:** Miller 7±2 → Cowan 4±1; persistensikan, autofill, jangan suruh mengingat.
+7. **Kepercayaan dalam detik:** 75% kredibilitas digerakkan desain (Stanford, Fogg 2003); tampilkan sumber, kesegaran, jumlah observasi, peringkat netral.
+8. **Formulir membunuh konversi:** 70,22% rata-rata cart abandonment (Baymard 2026); penyebab: biaya tambahan 48%, akun paksa 26%, total tak terlihat 22%, distrust 19%.
+9. **Aksesibilitas = jangkauan:** 1,3 M disabilitas (WHO); WCAG 2.2 AA / ISO 40500:2025; lansia & literasi rendah persona inti Indonesia.
+10. **Mobile-first = Indonesia-first:** 230 jt pengguna/80,5%; dominan Android; sensitif biaya data; distribusi WhatsApp; PWA/offline; rel QRIS.
+11. **Kebiasaan meretensi:** Fogg B=MAP; digest mingguan + alert ambang; penghitung penghematan; gamifikasi etis; overload notifikasi nyata.
+12. **Tanpa pola gelap:** 23 tipe (deceptive.design); terutama pencegahan perbandingan, biaya tersembunyi, preseleksi, urgensi palsu — kematian kepercayaan instan bagi pembanding.
 
-### 17.2 The effectiveness scorecard (weights)
-**Performance 20 · Clarity 20 · Trust 20 · Ease 15 · Habit 15 · Inclusion 10.** Launch target ≥75/100; world-class ≥88. Thresholds: task success ≥90%, first-click ≥60%, SEQ ≥5.5, SUS ≥75 (avg 68), LCP ≤2s goal, INP ≤200ms, CLS ≤0.1, D30 ≥8%, activation ≥25%, alerts opt-in ≥30%.
+### 17.2 Scorecard keefektifan (bobot)
+**Performance 20 · Clarity 20 · Trust 20 · Ease 15 · Habit 15 · Inclusion 10.** Target peluncuran ≥75/100; kelas dunia ≥88. Ambang: task success ≥90%, first-click ≥60%, SEQ ≥5,5, SUS ≥75 (rata-rata 68), LCP target ≤2 dtk, INP ≤200 mdtk, CLS ≤0,1, D30 ≥8%, aktivasi ≥25%, opt-in alert ≥30%.
 
-### 17.3 Design blueprint essentials
-- IA: search-first home + "Harga hari ini" + promo module + bottom nav (Beranda/Cari/Pindai/Notifikasi/Akun); card-sorted categories; deep links + WhatsApp share cards.
-- SKU page: range+median, sparkline + 7/30/90/365 chart, Rp/kg unit price, store list (price, distance, freshness, observations), alert CTA, report-price CTA, disclosed sponsorship.
-- Scan flow: in-context permission → auto-capture → editable extraction table → reward; manual fallback; graceful failure.
-- Performance budget: ≤170KB initial JS/CSS; LCP ≤2.0s; TTFB ≤0.8s; zero third-party JS by default; SSR/SSG + CDN + PWA.
-- Accessibility gate: WCAG 2.2 AA, zero criticals, TalkBack/VoiceOver pass, "Mode Lansia", 16px base, 4.5:1, 48dp, chart table alternatives.
-- Trust: provenance + freshness + counts on every price; methodology page; privacy center (UU PDP/PP 33/2026).
-- Habit: weekly digest default, quiet hours, one-tap unsubscribe, savings counter, reputation tiers.
+### 17.3 Esensi blueprint desain
+- IA: home search-first + "Harga hari ini" + modul promo + nav bawah (Beranda/Cari/Pindai/Notifikasi/Akun); kategori hasil card sorting; deep link + kartu share WhatsApp.
+- Halaman SKU: rentang+median, sparkline + grafik 7/30/90/365, harga per unit Rp/kg, daftar toko (harga, jarak, kesegaran, observasi), CTA alert, CTA lapor harga, sponsorship terungkap.
+- Alur scan: izin in-context → tangkap otomatis → tabel ekstraksi dapat diedit → reward; fallback manual; kegagalan anggun.
+- Anggaran performa: ≤170 KB JS/CSS awal; LCP ≤2,0 dtk; TTFB ≤0,8 dtk; nol JS pihak ketiga default; SSR/SSG + CDN + PWA.
+- Gerbang aksesibilitas: WCAG 2.2 AA, nol kritis, lulus TalkBack/VoiceOver, "Mode Lansia", dasar 16 px, 4,5:1, 48dp, alternatif tabel grafik.
+- Kepercayaan: provenans + kesegaran + jumlah pada setiap harga; halaman metodologi; pusat privasi (UU PDP/PP 33/2026).
+- Kebiasaan: default digest mingguan, jam tenang, berhenti satu ketuk, penghitung penghematan, tier reputasi.
 
-### 17.4 Validation plan (how "most effective" gets proven)
-- Phase 0: heuristic evaluation (3 evaluators) + competitive scorecard (PIHPS, Panel Harga, KlikIndomaret, Alfagift, Hargapedia, Keepa, Flipp).
-- Phase 1: 3×RITE rounds, 5 users each (housewives/students/warung owners); task success ≥80%→≥90%; card sort + tree test (n≥50) + first-click (n≥30, ≥60%).
-- Phase 2: unmoderated n≥100/flow; SUS ≥75; HEART + funnels + cohorts; Lighthouse CI gates + RUM p75.
-- Phase 3: 10 pre-registered A/B tests (search vs scan first; Rp/kg prominence; freshness badge; top-3 card; digest vs daily; sponsorship disclosure; savings counter; guest-first; sparkline; WA share card). α=0.05, power 80%, SRM checks, guardrails.
+### 17.4 Rencana validasi (bagaimana "paling efektif" dibuktikan)
+- Fase 0: evaluasi heuristik (3 evaluator) + scorecard kompetitif (PIHPS, Panel Harga, KlikIndomaret, Alfagift, Hargapedia, Keepa, Flipp).
+- Fase 1: 3× putaran RITE, 5 pengguna/putaran (IRT/ mahasiswa/warung); task success ≥80%→≥90%; card sort + tree test (n≥50) + first-click (n≥30, ≥60%).
+- Fase 2: tanpa moderator n≥100/alur; SUS ≥75; HEART + funnel + kohort; gerbang Lighthouse CI + RUM p75.
+- Fase 3: 10 uji A/B pra-registrasi (search vs scan dulu; penonjolan Rp/kg; badge kesegaran; kartu top-3; digest vs harian; pengungkapan sponsorship; penghitung penghematan; guest-first; sparkline; kartu share WA). α=0,05, power 80%, cek SRM, guardrail.
 
-### 17.5 UX completeness verdict
-16/20 UX domains fully documented; 3 require primary testing (our task success/SUS/retention; conversion effects; notification cadence); 1 monitored (WCAG 3). **No desk-researchable UX question remains open as of 12 Dec 2026.**
+### 17.5 Vonis kelengkapan UX
+16/20 domain UX terdokumentasi penuh; 3 memerlukan pengujian primer (task success/SUS/retensi kita; efek konversi; kadensi notifikasi); 1 dipantau (WCAG 3). **Tidak ada pertanyaan UX yang dapat di-desk-research yang masih terbuka per 12 Des 2026.**
 
 
 

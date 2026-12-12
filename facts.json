@@ -1,270 +1,269 @@
 {
   "meta": {
-    "title": "Riset Pasar — Riwayat Harga Sembako Indonesia",
-    "type": "market_research_report",
-    "language": "id",
-    "date": "2026-11-23",
-    "classification": "Rahasia (confidential)",
-    "pages": 20,
-    "source_original": "C:/Users/Irma Janu/AppData/Local/Cline/sembako_research/source_original.pdf",
-    "extracted_text": "sembako_full_text.txt",
-    "analysis": "ANALYSIS.md",
-    "analysis_date": "2026-12-12",
-    "integrity_note": "Session-attached copy was corrupted (binary streams replaced by U+FFFD). Analysis used intact original from Downloads."
+    "judul": "Riset Pasar — Riwayat Harga Sembako Indonesia",
+    "tipe": "laporan_riset_pasar",
+    "bahasa": "id",
+    "tanggal": "2026-11-23",
+    "klasifikasi": "Rahasia (kini dipublikasikan oleh penulis)",
+    "halaman": 20,
+    "sumber_asli": "source_original.pdf",
+    "teks_ekstraksi": "sembako_full_text.txt",
+    "analisis": "ANALYSIS.md",
+    "tanggal_analisis": "2026-12-12",
+    "catatan_integritas": "Salinan yang dilampirkan pada sesi chat rusak (stream biner diganti U+FFFD). Analisis menggunakan salinan asli yang utuh dari Downloads."
   },
-  "core_thesis": "No integrated, large-scale commercial app in Indonesia compares sembako prices in real time across warung kelontong, traditional markets and modern retail, despite ~58% of consumers actively seeking it.",
-  "market": {
-    "total_usd_bn": [101, 102],
-    "yoy_growth_pct": 5,
-    "traditional_trade": {"value_usd_bn": 77, "share_pct": [55, 67], "trend": "slowly declining"},
-    "modern_trade": {"value_usd_bn": 24, "share_pct": [25, 30], "trend": "aggressive growth"},
-    "e_grocery_qcommerce": {"value_usd_bn": 5, "share_pct": 5, "trend": "double-digit growth"},
-    "warung_count_m": 3.9,
-    "warung_count_2007_m": 6.1,
-    "umkm_retail_units_m": 14.44,
-    "kabupaten_kota_markets": 514,
-    "alfamart_indomaret_outlets": "44,000-50,000+",
-    "internal_inconsistency": "Components sum to ~$106B vs stated $101-102B; $77B implies ~76% of $101B, conflicting with 55-67% share label."
+  "tesis_inti": "Tidak ada aplikasi komersial terpadu berskala besar di Indonesia yang membandingkan harga sembako real-time lintas warung kelontong, pasar tradisional, dan ritel modern, meskipun ~58% konsumen aktif mencarinya.",
+  "pasar": {
+    "total_usd_miliar": [101, 102],
+    "pertumbuhan_yoy_persen": 5,
+    "perdagangan_tradisional": {"nilai_usd_miliar": 77, "porsi_persen": [55, 67], "tren": "menurun perlahan"},
+    "perdagangan_modern": {"nilai_usd_miliar": 24, "porsi_persen": [25, 30], "tren": "pertumbuhan agresif"},
+    "e_grocery_qcommerce": {"nilai_usd_miliar": 5, "porsi_persen": 5, "tren": "pertumbuhan dua digit"},
+    "jumlah_warung_juta": 3.9,
+    "jumlah_warung_2007_juta": 6.1,
+    "unit_ritel_umkm_juta": 14.44,
+    "pasar_tradisional_kab_kota": 514,
+    "gerai_alfamart_indomaret": "44.000-50.000+",
+    "inkonsistensi_internal": "Komponen berjumlah ~$106 M vs total yang dinyatakan $101-102 M; $77 M menyiratkan ~76% dari $101 M, bertentangan dengan label porsi 55-67%."
   },
-  "inflation": {
-    "volatile_food_2025_pct": 6.21,
-    "ihk_2025_pct": 2.92,
-    "ihk_2024_end_pct": 1.57,
-    "volatile_food_2024_end_pct": 0.12,
-    "volatile_food_2024_q1_peak_pct": [8, 10],
-    "drivers": ["extreme weather (El Nino/La Nina/floods)", "religious holidays demand +20-40%", "global commodities (CPO, soy, wheat)", "distribution disruptions (5-6 intermediary layers)"]
+  "inflasi": {
+    "pangan_bergejolak_2025_persen": 6.21,
+    "ihk_2025_persen": 2.92,
+    "ihk_akhir_2024_persen": 1.57,
+    "pangan_bergejolak_akhir_2024_persen": 0.12,
+    "puncak_pangan_bergejolak_q1_2024_persen": [8, 10],
+    "pemicu": ["cuaca ekstrem (El Nino/La Nina/banjir)", "hari besar keagamaan permintaan +20-40%", "komoditas global (CPO, kedelai, gandum)", "gangguan distribusi (5-6 lapis perantara)"]
   },
   "digital": {
-    "internet_penetration_pct": 80.66,
-    "internet_users_m": 229.4,
-    "urban_penetration_pct": 84.5,
-    "rural_penetration_pct": 77,
-    "genz_millennial_pct": 89,
-    "mobile_connections_m": 356,
-    "daily_online": "7h22m"
+    "penetrasi_internet_persen": 80.66,
+    "pengguna_internet_juta": 229.4,
+    "penetrasi_urban_persen": 84.5,
+    "penetrasi_rural_persen": 77,
+    "genz_milenial_persen": 89,
+    "koneksi_mobile_juta": 356,
+    "waktu_online_harian": "7j22m"
   },
-  "consumer": {
-    "value_shopper_pct": 71,
-    "comparison_app_pct": 58,
-    "supermarket_app_pct": 63,
-    "shopping_list_pct": 59,
-    "source": "YouGov APAC Grocery Retail 2025 (single-source, intent-level)"
+  "konsumen": {
+    "value_shopper_persen": 71,
+    "aplikasi_pembanding_persen": 58,
+    "aplikasi_supermarket_persen": 63,
+    "daftar_belanja_persen": 59,
+    "sumber": "YouGov APAC Grocery Retail 2025 (sumber tunggal, level niat)"
   },
-  "commodities_2024_2025": [
-    {"name": "Beras (medium/premium)", "note": "Q1-Q2 2024 spike; GKP Rp6,800-7,000/kg above HPP; 2025 stable-high, new HET", "volatility": "HIGH"},
-    {"name": "Bawang merah", "note": "Apr 2024 ~Rp70,000/kg Java floods; 2025 cumulative +16%+", "volatility": "VERY_HIGH"},
-    {"name": "Cabai merah/rawit", "note": "Rp60,000-80,000+/kg at peaks; main volatile-food driver", "volatility": "EXTREME"},
-    {"name": "Minyak goreng", "note": "Stable; Minyakita at HET", "volatility": "LOW"},
-    {"name": "Telur ayam ras", "note": "Rp26,000-28,000/kg seasonal", "volatility": "MEDIUM"},
-    {"name": "Daging ayam ras", "note": "Rp35,000-41,000/kg, rises at HBKN", "volatility": "MEDIUM"}
+  "komoditas_2024_2025": [
+    {"nama": "Beras (medium/premium)", "catatan": "Lonjakan Q1-Q2 2024; GKP Rp6.800-7.000/kg di atas HPP; 2025 stabil-tinggi, HET baru", "volatilitas": "TINGGI"},
+    {"nama": "Bawang merah", "catatan": "Apr 2024 ~Rp70.000/kg banjir Jawa; 2025 kumulatif +16%+", "volatilitas": "SANGAT_TINGGI"},
+    {"nama": "Cabai merah/rawit", "catatan": "Rp60.000-80.000+/kg saat puncak; pendorong utama pangan bergejolak", "volatilitas": "EKSTREM"},
+    {"nama": "Minyak goreng", "catatan": "Stabil; Minyakita sesuai HET", "volatilitas": "RENDAH"},
+    {"nama": "Telur ayam ras", "catatan": "Rp26.000-28.000/kg musiman", "volatilitas": "SEDANG"},
+    {"nama": "Daging ayam ras", "catatan": "Rp35.000-41.000/kg, naik saat HBKN", "volatilitas": "SEDANG"}
   ],
-  "competitors": {
-    "government": [
-      {"name": "PIHPS / hargapangan.id", "org": "Bank Indonesia + Kemendag", "limitation": "averages not per-store; limited markets; poor UX"},
-      {"name": "SP2KP", "org": "Kemendag", "limitation": "not real-time; macro; monthly bulletins"},
-      {"name": "Panel Harga", "org": "Bapanas", "limitation": "impractical for daily use"}
+  "kompetitor": {
+    "pemerintah": [
+      {"nama": "PIHPS / hargapangan.id", "organisasi": "Bank Indonesia + Kemendag", "batasan": "rata-rata bukan per-toko; pasar terbatas; UX buruk"},
+      {"nama": "SP2KP", "organisasi": "Kemendag", "batasan": "tidak real-time; makro; buletin bulanan"},
+      {"nama": "Panel Harga", "organisasi": "Bapanas", "batasan": "tidak praktis untuk penggunaan harian"}
     ],
-    "retailer_apps": [
-      {"name": "KlikIndomaret", "scope": "Indomaret only"},
-      {"name": "Alfagift", "scope": "Alfamart only"},
-      {"name": "Hypermart Online", "scope": "Hypermart only"},
-      {"name": "Super Indo App", "scope": "Super Indo only"}
+    "aplikasi_peritel": [
+      {"nama": "KlikIndomaret", "cakupan": "hanya Indomaret"},
+      {"nama": "Alfagift", "cakupan": "hanya Alfamart"},
+      {"nama": "Hypermart Online", "cakupan": "hanya Hypermart"},
+      {"nama": "Super Indo App", "cakupan": "hanya Super Indo"}
     ],
-    "egrocery_qcommerce": ["Sayurbox (farm-to-table, competitive fresh)", "TaniHub (B2C+B2B)", "Astro (15-min q-commerce, premium markup)", "Pasarnow (B2C + supply chain, Jabodetabek/Bandung/Surabaya)"],
+    "egrocery_qcommerce": ["Sayurbox (farm-to-table, segar kompetitif)", "TaniHub (B2C+B2B)", "Astro (q-commerce 15 menit, markup premium)", "Pasarnow (B2C + supply chain, Jabodetabek/Bandung/Surabaya)"],
     "b2b_warung": ["AYO Toko (SRC)", "Mitra Bukalapak", "Mitra Tokopedia", "SuperApp / Mitra Warga"]
   },
-  "gap_analysis": {
-    "multi_store_item_comparison": false,
-    "per_store_price_history": false,
-    "cheapest_basket_recommendation": false,
-    "price_drop_alerts": false,
-    "warung_vs_supermarket": false,
-    "promo_checking": "partial",
-    "national_regional_averages": true
+  "analisis_celah": {
+    "perbandingan_multi_toko": false,
+    "riwayat_harga_per_toko": false,
+    "rekomendasi_keranjang_termurah": false,
+    "alert_penurunan_harga": false,
+    "perbandingan_warung_vs_swalayan": false,
+    "cek_promo": "parsial",
+    "rata_rata_nasional_regional": true
   },
-  "benchmarks": [
-    {"model": "Whole-basket comparator", "example": "mySupermarket UK 2006-2020", "status": "CLOSED", "lesson": "don't depend on retailer data feeds"},
-    {"model": "Whole-basket live", "example": "Basket (US), Trolley.co.uk", "status": "active, hard to scale", "lesson": "scraping expensive; retailers block bots"},
-    {"model": "Flyer aggregator", "example": "Flipp (North America)", "status": "big success", "lesson": "work WITH retailers"},
-    {"model": "Receipt scanner/AI", "example": "Groceries Tracker, CartLens", "status": "rising", "lesson": "consumer-sourced data, no API needed"},
-    {"model": "Q-commerce comparator", "example": "Quick Compare, Comparify (India)", "status": "developing", "lesson": "fits urban Indonesia"},
-    {"model": "RECOMMENDED for RI", "example": "Receipt scanning + crowd-sourcing", "status": "recommended", "lesson": "no retailer cooperation; covers warung; real transactions; high accuracy"}
+  "benchmark": [
+    {"model": "Pembanding keranjang penuh", "contoh": "mySupermarket Inggris 2006-2020", "status": "TUTUP", "pelajaran": "jangan bergantung feed data peritel"},
+    {"model": "Keranjang live", "contoh": "Basket (AS), Trolley.co.uk", "status": "aktif, sulit skala", "pelajaran": "scraping mahal; peritel blokir bot"},
+    {"model": "Aggregator flyer", "contoh": "Flipp (Amerika Utara)", "status": "sukses besar", "pelajaran": "bekerja DENGAN peritel"},
+    {"model": "Receipt scanner/AI", "contoh": "Groceries Tracker, CartLens", "status": "naik", "pelajaran": "data dari konsumen, tanpa API"},
+    {"model": "Pembanding q-commerce", "contoh": "Quick Compare, Comparify (India)", "status": "berkembang", "pelajaran": "cocok urban Indonesia"},
+    {"model": "DIREKOMENDASIKAN untuk RI", "contoh": "Receipt scanning + crowd-sourcing", "status": "rekomendasi", "pelajaran": "tanpa kerja sama peritel; mencakup warung; transaksi riil; akurasi tinggi"}
   ],
-  "tam_sam_som_m": {"tam": 282, "sam": [160, 180], "som": [25, 40]},
-  "feasibility_scores": {
+  "tam_sam_som_juta": {"tam": 282, "sam": [160, 180], "som": [25, 40]},
+  "skor_kelayakan": {
     "receipt_scanner_price_history": 16,
     "promo_aggregator_flipp": 14,
     "crowdsourced_price_db": 13,
     "qcommerce_comparator": 13,
     "b2b_saas_warung": 12,
     "full_api_comparator": 8,
-    "scale": "out of 20"
+    "skala": "dari 20"
   },
-  "product": {
-    "name": "Smart Sembako Tracker",
-    "features": ["AI receipt scanner", "personal price history", "community crowd-sourcing", "smart price-drop alerts", "basket comparison"]
+  "produk": {
+    "nama": "Smart Sembako Tracker",
+    "fitur": ["AI receipt scanner", "riwayat harga pribadi", "crowd-sourcing komunitas", "alert pintar penurunan harga", "perbandingan keranjang"]
   },
   "gtm": {
-    "phase1": {"window": "0-6 months", "actions": "MVP receipt scanner; Jakarta/Surabaya/Bandung; 10k early adopters; PIHPS seed data"},
-    "phase2": {"window": "6-18 months", "actions": "community crowd-sourcing; PIHPS + promo catalogs; alerts + basket comparison; affiliate & brand partnerships"},
-    "phase3": {"window": "18-36 months", "actions": "tier-2/3 cities; B2B data analytics; warung/e-grocery partnerships; white-label Pemda"}
+    "fase1": {"jendela": "0-6 bulan", "aksi": "MVP receipt scanner; Jakarta/Surabaya/Bandung; 10 rb early adopter; seed PIHPS"},
+    "fase2": {"jendela": "6-18 bulan", "aksi": "crowd-sourcing komunitas; PIHPS + katalog promo; alert + basket comparison; affiliate & brand partnership"},
+    "fase3": {"jendela": "18-36 bulan", "aksi": "kota tier-2/3; B2B data analytics; kemitraan warung/e-grocery; white-label Pemda"}
   },
-  "personas": [
-    {"tier": 1, "persona": "Urban housewives 25-45", "traits": "price-sensitive, shop 2-3x/week"},
-    {"tier": 2, "persona": "Students & young workers", "traits": "budget-limited, digital native, gamification"},
-    {"tier": 3, "persona": "Warung owners / UMKM", "traits": "need competitor prices, thin margins (B2B)"}
+  "persona": [
+    {"tier": 1, "persona": "Ibu rumah tangga urban 25-45", "sifat": "sensitif harga, belanja 2-3x/minggu"},
+    {"tier": 2, "persona": "Mahasiswa & pekerja muda", "sifat": "budget terbatas, digital native, gamifikasi"},
+    {"tier": 3, "persona": "Pemilik warung / UMKM", "sifat": "butuh harga pesaing, margin tipis (B2B)"}
   ],
-  "monetization": [
-    {"stream": "Freemium", "phase": "1", "potential": 2},
-    {"stream": "Affiliate marketing", "phase": "2", "potential": 3},
-    {"stream": "B2B data & analytics", "phase": "2-3", "potential": 5},
-    {"stream": "Brand partnerships", "phase": "2-3", "potential": 4},
-    {"stream": "White-label pemerintah", "phase": "3", "potential": 3}
+  "monetisasi": [
+    {"aliran": "Freemium", "fase": "1", "potensi": 2},
+    {"aliran": "Affiliate marketing", "fase": "2", "potensi": 3},
+    {"aliran": "B2B data & analytics", "fase": "2-3", "potensi": 5},
+    {"aliran": "Brand partnerships", "fase": "2-3", "potensi": 4},
+    {"aliran": "White-label pemerintah", "fase": "3", "potensi": 3}
   ],
-  "risks": [
-    {"risk": "Retailer blocks transparency", "probability": "HIGH", "impact": "HIGH", "mitigation": "receipt scanning (consumer-side data)"},
-    {"risk": "Cold start (empty DB)", "probability": "HIGH", "impact": "HIGH", "mitigation": "PIHPS seed + gamified early contributors"},
-    {"risk": "Monetization difficulty", "probability": "MEDIUM", "impact": "HIGH", "mitigation": "B2B pivot early; freemium+affiliate hybrid"},
-    {"risk": "Crowd accuracy", "probability": "MEDIUM", "impact": "MEDIUM", "mitigation": "AI verification + moderation + reputation scoring"},
-    {"risk": "Big competitor entry", "probability": "MEDIUM", "impact": "HIGH", "mitigation": "first-mover + community/data moat"},
-    {"risk": "Data-privacy regulation", "probability": "LOW", "impact": "MEDIUM", "mitigation": "compliance by design; anonymization"}
+  "risiko": [
+    {"risiko": "Peritel blokir transparansi", "probabilitas": "TINGGI", "dampak": "TINGGI", "mitigasi": "receipt scanning (data sisi konsumen)"},
+    {"risiko": "Cold start (DB kosong)", "probabilitas": "TINGGI", "dampak": "TINGGI", "mitigasi": "seed PIHPS + kontributor awal bergamifikasi"},
+    {"risiko": "Monetisasi sulit", "probabilitas": "SEDANG", "dampak": "TINGGI", "mitigasi": "pivot B2B awal; hybrid freemium+affiliate"},
+    {"risiko": "Akurasi crowd", "probabilitas": "SEDANG", "dampak": "SEDANG", "mitigasi": "verifikasi AI + moderasi + skor reputasi"},
+    {"risiko": "Masuknya kompetitor besar", "probabilitas": "SEDANG", "dampak": "TINGGI", "mitigasi": "first-mover + moat komunitas/data"},
+    {"risiko": "Regulasi privasi data", "probabilitas": "RENDAH", "dampak": "SEDANG", "mitigasi": "kepatuhan by design; anonimisasi"}
   ],
-  "verdict": "Strong demand + real gap + adequate infrastructure + policy support; entry timing optimal 2026-2027.",
-  "verification_2026_12_12": {
-    "verified": [
-      "APJII 2025 internet penetration 80.66% (Kompas, 6 Aug 2025)",
-      "BPS Dec 2025 YoY inflation 2.92% (official BPS, 5 Jan 2026)",
-      "Alfamart+Indomaret 44,366 gerai (CNBC Indonesia, 27 Feb 2026)",
-      "mySupermarket 2006 to 1 Mar 2020 closure (Wikipedia)",
-      "DataReportal Digital 2025: 356M mobile connections, 212M internet users (alternate methodology)",
-      "No dominant integrated sembako price comparator found in Dec 2026 news scan"
+  "vonis": "Demand kuat + celah nyata + infrastruktur memadai + dukungan kebijakan; timing masuk optimal 2026-2027.",
+  "verifikasi_2026_12_12": {
+    "terverifikasi": [
+      "Penetrasi internet APJII 2025 80,66% (Kompas, 6 Agu 2025)",
+      "Inflasi YoY BPS Des 2025 2,92% (resmi BPS, 5 Jan 2026)",
+      "44.366 gerai Alfamart+Indomaret (CNBC Indonesia, 27 Feb 2026)",
+      "mySupermarket 2006 hingga penutupan 1 Mar 2020 (Wikipedia)",
+      "DataReportal Digital 2025: 356 jt koneksi mobile, 212 jt pengguna internet (metodologi alternatif)",
+      "Tidak ada pembanding harga sembako terpadu dominan dalam pemindaian berita Des 2026"
     ],
-    "corrections_for_reuse": [
-      "'$101 M' must be read as $101 billion (miliar)",
-      "Components sum ~$106B vs stated total $101-102B",
-      "Traditional $77B implies ~76% share vs stated 55-67%",
-      "58%/71% YouGov stats are single-source and intent-level",
-      "SOM 25-40M is ambitious for 3-year horizon",
-      "Missing: financial model, CAC/LTV, SKU architecture, UU PDP compliance"
+    "koreksi_untuk_penggunaan_ulang": [
+      "'$101 M' harus dibaca $101 miliar",
+      "Komponen berjumlah ~$106 M vs total yang dinyatakan $101-102 M",
+      "Perdagangan tradisional $77 M menyiratkan ~76% porsi vs 55-67% yang dinyatakan",
+      "Statistik YouGov 58%/71% bersumber tunggal dan level niat",
+      "SOM 25-40 jt ambisius untuk horizon 3 tahun",
+      "Hilang: model finansial, CAC/LTV, arsitektur SKU, kepatuhan UU PDP"
     ],
-    "new_context_2026": [
-      "Kemkomdigi drafting price-transparency rules for delivery services (Oct 2026)",
-      "Kopdes Merah Putih village cooperative rollout (~80k outlets) - channel/white-label opportunity",
-      "Warung Madura 24-hour chains emerging",
-      "Rupiah weakness pressuring imported staples (wheat/soy), Kompas Mar 2026"
+    "konteks_baru_2026": [
+      "Kemkomdigi menyusun aturan transparansi harga layanan pengiriman (Okt 2026)",
+      "Gelar Kopdes Merah Putih koperasi desa (~80 rb gerai) - peluang kanal/white-label",
+      "Jaringan Warung Madura 24 jam muncul",
+      "Pelemahan rupiah menekan bahan impor (gandum/kedelai), Kompas Mar 2026"
     ]
   },
   "addendum_2026_12": {
-    "document": "ADDENDUM.md",
-    "new_competitors": {
+    "dokumen": "ADDENDUM.md",
+    "kompetitor_baru": {
       "snapcart": {
-        "what": "Indonesian receipt-scanning consumer panel + B2B shopper data; services TASC/OPTI/CART; clients Nestle, Wardah, L'Oreal",
-        "significance": "proves receipt-to-B2B-data model works; not a consumer price comparator; potential partner/acquirer; watch for consumer pivot"
+        "apa": "Panel konsumen pemindaian struk Indonesia + data shopper B2B; layanan TASC/OPTI/CART; klien Nestle, Wardah, L'Oreal",
+        "signifikansi": "membuktikan model struk-ke-data-B2B bekerja; bukan pembanding harga konsumen; mitra/akuisitor potensial; awasi pivot konsumen"
       },
-      "app_store_scan": {
-        "query": "harga sembako",
-        "apps_found": 14,
-        "integrated_comparator_exists": false,
-        "examples": ["Daftar Harga Sembako (Gedevio 4.6)", "Harga Sembako Provinsi (TRANSNITY 3.9)", "Harga Pangan Nasional (BI 3.7)", "Panel Harga Pangan (Bapanas 2.6)", "Hargapedia (Intrack MY 3.9)", "PriceSnap (4.8)", "B2B grosir apps"]
+      "pemindaian_app_store": {
+        "kueri": "harga sembako",
+        "aplikasi_ditemukan": 14,
+        "pembanding_terpadu_ada": false,
+        "contoh": ["Daftar Harga Sembako (Gedevio 4,6)", "Harga Sembako Provinsi (TRANSNITY 3,9)", "Harga Pangan Nasional (BI 3,7)", "Panel Harga Pangan (Bapanas 2,6)", "Hargapedia (Intrack MY 3,9)", "PriceSnap (4,8)", "Aplikasi grosir B2B"]
       },
-      "legacy_comparators": {"iprice": "legacy, no current grocery presence", "priceza": "legacy, 2018-era coverage only"},
-      "astro": {"status": "Google Play Best of 2026", "note": "q-commerce strong; data source/partner"},
-      "getplus": {"status": "first AI retail media network in Indonesia (Jan 2024)"},
-      "kopdes": {"built": 31397, "revenue_idr_bn": 403.58, "note": "transactions dominated by fertilizer and sembako; target ~80k outlets"}
+      "pembanding_legacy": {"iprice": "legacy, tanpa kehadiran grocery saat ini", "priceza": "legacy, liputan era 2018"},
+      "astro": {"status": "Google Play Best of 2026", "catatan": "q-commerce kuat; sumber data/mitra"},
+      "getplus": {"status": "jaringan retail media AI pertama di Indonesia (Jan 2024)"},
+      "kopdes": {"terbangun": 31397, "omzet_idr_miliar": 403.58, "catatan": "transaksi didominasi pupuk dan sembako; target ~80 rb gerai"}
     },
-    "live_snapshot_dec_2026": {
-      "chili_rawit_red_national_idr_kg": 105900,
-      "chili_mamuju_idr_kg": 120000,
-      "rice_yoy_pct": 13.01,
-      "bulog_nataru_buffer_tons": 400000,
-      "inflation_oct_2026_yoy_pct": 2.23,
-      "digital_2026": {"internet_users_m": 230, "penetration_pct": 80.5, "mobile_connections_m": 331, "social_identities_m": 180, "population_m": 286, "urban_pct": 60},
-      "qris": {"users_m": 65.77, "merchants_m": 44.86, "q3_2026_growth_pct": 75.8},
-      "startup_funding_2026_idr_tn": 7.02
+    "snapshot_live_des_2026": {
+      "cabai_rawit_merah_nasional_idr_kg": 105900,
+      "cabai_mamuju_idr_kg": 120000,
+      "beras_yoy_persen": 13.01,
+      "buffer_nataru_bulog_ton": 400000,
+      "inflasi_okt_2026_yoy_persen": 2.23,
+      "digital_2026": {"pengguna_internet_juta": 230, "penetrasi_persen": 80.5, "koneksi_mobile_juta": 331, "identitas_sosial_juta": 180, "populasi_juta": 286, "urban_persen": 60},
+      "qris": {"pengguna_juta": 65.77, "merchant_juta": 44.86, "pertumbuhan_q3_2026_persen": 75.8},
+      "pendanaan_startup_2026_idr_triliun": 7.02
     },
-    "financial_framework": {
+    "kerangka_finansial": {
       "cpi_usd": [0.15, 0.6],
-      "blended_cac_usd": [0.5, 2.0],
-      "d30_retention_pct": [2, 6],
-      "ocr_cost_per_receipt_usd": [0.000, 0.01],
-      "affiliate_rate_pct": [1, 5],
-      "b2b_acv_usd": [10000, 50000],
-      "retail_media_cpm_usd": [2, 8],
-      "seed_need_usd": [1500000, 3000000],
-      "note": "all ranges are ESTIMATES for planning"
+      "cac_blended_usd": [0.5, 2.0],
+      "retensi_d30_persen": [2, 6],
+      "biaya_ocr_per_struk_usd": [0.000, 0.01],
+      "tarif_affiliate_persen": [1, 5],
+      "acv_b2b_usd": [10000, 50000],
+      "cpm_retail_media_usd": [2, 8],
+      "kebutuhan_seed_usd": [1500000, 3000000],
+      "catatan": "semua rentang adalah ESTIMASI untuk perencanaan"
     },
-    "tech_stack": {
-      "ocr": ["ML Kit on-device (free)", "Document AI/Textract ~$1.5/1k pages", "LLM vision ~$0.002-0.01/scan"],
-      "sku_taxonomy_mvp": [300, 1000],
-      "sku_taxonomy_year2": [5000, 15000],
-      "data_quality_target": ">=3 observations/SKU/week/city; freshness <7d for 80% SKUs"
+    "stack_teknis": {
+      "ocr": ["ML Kit on-device (gratis)", "Document AI/Textract ~$1,5/1.000 halaman", "LLM vision ~$0,002-0,01/scan"],
+      "taksonomi_sku_mvp": [300, 1000],
+      "taksonomi_sku_tahun2": [5000, 15000],
+      "target_kualitas_data": ">=3 observasi/SKU/minggu/kota; kesegaran <7 hari untuk 80% SKU"
     },
-    "legal": {
-      "uu_pdp": "Law 27/2022, effective 17 Oct 2024, sanctions up to 2% annual revenue",
-      "pp_33_2026": "implementing regulation in force (Hukumonline 21 Oct 2026); PDP agency formation accelerated (Sep 2026)",
-      "other": ["PSE registration via OSS", "PMSE VAT", "UU ITE", "KPPU compliance", "app-store UGC moderation"]
+    "hukum": {
+      "uu_pdp": "UU 27/2022, berlaku 17 Okt 2024, sanksi hingga 2% pendapatan tahunan",
+      "pp_33_2026": "peraturan pelaksana berlaku (Hukumonline 21 Okt 2026); pembentukan badan PDP dipercepat (Sep 2026)",
+      "lainnya": ["registrasi PSE via OSS", "PMSE VAT", "UU ITE", "kepatuhan KPPU", "moderasi UGC app store"]
     },
-    "expanded_risks": [
-      "Snapcart or similar launches consumer comparator (M x H)",
-      "AI search commoditization (M x H)",
-      "PDP enforcement after PP 33/2026 (M x M)",
-      "Kopdes pricing distortions (M x M)",
-      "Funding market selectivity (H x H)",
-      "Data poisoning / fake receipts (M x M)",
-      "Platform dependency (M x M)",
-      "Retailer pushback on promo data (L x M)"
+    "risiko_diperluas": [
+      "Snapcart atau serupa meluncurkan pembanding konsumen (S x T)",
+      "Komoditisasi AI search (S x T)",
+      "Penegakan PDP pasca PP 33/2026 (S x S)",
+      "Distorsi harga Kopdes (S x S)",
+      "Selektivitas pasar pendanaan (T x T)",
+      "Peracunan data / struk palsu (S x S)",
+      "Ketergantungan platform (S x S)",
+      "Penolakan peritel atas data promo (R x S)"
     ]
   },
-  "research_completeness": {
-    "certified_date": "2026-12-12",
-    "desk_research_domains_done": 18,
-    "primary_research_required": [
-      "consumer willingness-to-pay / price elasticity",
-      "actual CAC/LTV/retention for this product",
-      "true SKU coverage & receipt-format mix by city",
-      "retailer/partner willingness (data, promos, white-label)",
-      "legal opinion on UU PDP/PP 33/2026 for receipt data"
+  "kelengkapan_riset": {
+    "tanggal_sertifikasi": "2026-12-12",
+    "domain_desk_research_selesai": 18,
+    "riset_primer_diperlukan": [
+      "kemauan bayar konsumen / elastisitas harga",
+      "CAC/LTV/retensi aktual untuk produk ini",
+      "cakupan SKU & campuran format struk per kota",
+      "kesediaan mitra/peritel (data, promo, white-label)",
+      "opini hukum UU PDP/PP 33/2026 untuk data struk"
     ],
-    "inherently_unknowable": ["exact competitor roadmaps (Snapcart, super-apps)"],
-    "verdict": "All desk-researchable domains complete and documented as of 12 Dec 2026; only 5 primary-research unknowns remain"
+    "tak_dapat_diketahui": ["roadmap kompetitor persis (Snapcart, super-app)"],
+    "vonis": "Semua domain yang dapat di-desk-research selesai dan terdokumentasi per 12 Des 2026; hanya 5 ketidakpastian riset primer tersisa"
   },
-  "ux_research": {
-    "document": "UX_RESEARCH.md",
-    "research_date": "2026-12-12",
-    "effectiveness_model": {
-      "weights_pct": {"performance": 20, "clarity": 20, "trust": 20, "ease": 15, "habit": 15, "inclusion": 10},
-      "launch_target": 75,
-      "world_class": 88
+  "riset_ux": {
+    "dokumen": "UX_RESEARCH.md",
+    "tanggal_riset": "2026-12-12",
+    "model_keefektifan": {
+      "bobot_persen": {"performance": 20, "clarity": 20, "trust": 20, "ease": 15, "habit": 15, "inclusion": 10},
+      "target_peluncuran": 75,
+      "kelas_dunia": 88
     },
-    "benchmarks": {
-      "cart_abandonment_pct": 70.22,
-      "abandonment_reasons_pct": {"extra_costs": 48, "forced_account": 26, "slow_delivery": 23, "complicated_checkout": 22, "no_total_upfront": 22, "distrust": 19, "site_errors": 13, "long_process": 12, "payment_options": 12, "card_declined": 8},
-      "first_impression_ms": 50,
-      "credibility_design_driven_pct": 75,
-      "choice_overload_jam": {"24_options_purchase_pct": 3, "6_options_purchase_pct": 30},
-      "disability_people_billion": 1.3,
-      "sus_industry_average": 68,
-      "sus_target": 75,
-      "task_success_target_pct": 90,
-      "first_click_target_pct": 60,
-      "seq_target": 5.5,
-      "d30_retention_target_pct": 8,
-      "activation_target_pct": 25,
-      "alerts_optin_target_pct": 30
+    "benchmark": {
+      "cart_abandonment_persen": 70.22,
+      "alasan_abandonment_persen": {"biaya_tambahan": 48, "akun_paksa": 26, "pengiriman_lambat": 23, "checkout_rumit": 22, "total_tak_terlihat": 22, "distrust": 19, "error_situs": 13, "proses_panjang": 12, "metode_bayar_kurang": 12, "kartu_ditolak": 8},
+      "kesan_pertama_mdtk": 50,
+      "kredibilitas_digerakkan_desain_persen": 75,
+      "overload_pilihan_selai": {"24_opsi_persen": 3, "6_opsi_persen": 30},
+      "disabilitas_miliar": 1.3,
+      "rata_rata_sus": 68,
+      "target_sus": 75,
+      "target_task_success_persen": 90,
+      "target_first_click_persen": 60,
+      "target_seq": 5.5,
+      "target_retensi_d30_persen": 8,
+      "target_aktivasi_persen": 25,
+      "target_optin_alert_persen": 30
     },
-    "core_web_vitals": {"lcp_s": 2.5, "inp_ms": 200, "cls": 0.1, "ttfb_s": 0.8, "lcp_goal_s": 2.0},
-    "performance_budget": {"initial_js_css_kb": 170, "hero_image_kb": 100, "font_families": 2, "third_party_js": 0},
-    "accessibility": {"standard": "WCAG 2.2 AA (ISO/IEC 40500:2025)", "min_target_css_px": 24, "recommended_tap_dp": 48, "contrast_ratio": "4.5:1", "base_font_px": 16, "elderly_mode": true},
-    "ia": {"nav": ["Beranda", "Cari", "Pindai", "Notifikasi", "Akun"], "home": "search-first + harga hari ini + promo module", "categories": ["Beras", "Minyak & Gula", "Bumbu Dapur", "Telur & Daging", "Susu & Anak", "Lainnya"]},
-    "validation_plan": {
-      "phase0": "heuristic evaluation (3 evaluators) + competitive scorecard",
-      "phase1": "3 RITE rounds x 5 users; card sort; tree test n>=50; first-click n>=30",
-      "phase2": "unmoderated n>=100/flow; SUS; HEART; Lighthouse CI + RUM",
-      "phase3": ["search vs scan first", "Rp/kg prominence", "freshness badge", "top-3 card", "digest vs daily", "sponsorship disclosure", "savings counter", "guest-first", "sparkline", "WA share card"],
-      "stats": {"alpha": 0.05, "power": 0.8, "srm_check": true, "guardrails": ["crash-free", "p95 latency", "uninstalls", "complaints"]}
+    "core_web_vitals": {"lcp_dtk": 2.5, "inp_mdtk": 200, "cls": 0.1, "ttfb_dtk": 0.8, "target_lcp_dtk": 2.0},
+    "anggaran_performa": {"js_css_awal_kb": 170, "gambar_hero_kb": 100, "keluarga_font": 2, "js_pihak_ketiga": 0},
+    "aksesibilitas": {"standar": "WCAG 2.2 AA (ISO/IEC 40500:2025)", "target_min_css_px": 24, "rekomendasi_ketuk_dp": 48, "rasio_kontras": "4,5:1", "font_dasar_px": 16, "mode_lansia": true},
+    "ia": {"nav": ["Beranda", "Cari", "Pindai", "Notifikasi", "Akun"], "home": "search-first + harga hari ini + modul promo", "kategori": ["Beras", "Minyak & Gula", "Bumbu Dapur", "Telur & Daging", "Susu & Anak", "Lainnya"]},
+    "rencana_validasi": {
+      "fase0": "evaluasi heuristik (3 evaluator) + scorecard kompetitif",
+      "fase1": "3 putaran RITE x 5 pengguna; card sort; tree test n>=50; first-click n>=30",
+      "fase2": "tanpa moderator n>=100/alur; SUS; HEART; Lighthouse CI + RUM",
+      "fase3": ["search vs scan dulu", "penonjolan Rp/kg", "badge kesegaran", "kartu top-3", "digest vs harian", "pengungkapan sponsorship", "penghitung penghematan", "guest-first", "sparkline", "kartu share WA"],
+      "statistik": {"alpha": 0.05, "power": 0.8, "cek_srm": true, "guardrail": ["crash-free", "latensi p95", "uninstall", "keluhan"]}
     },
-    "dark_pattern_policy": "prohibited: comparison prevention, hidden costs, fake scarcity/urgency/social proof, preselection, confirmshaming, hard to cancel, disguised ads",
-    "completeness": {"domains_documented": 16, "primary_testing_required": 3, "monitored": 1, "verdict": "No desk-researchable UX question remains open as of 12 Dec 2026"}
+    "kebijakan_pola_gelap": "dilarang: pencegahan perbandingan, biaya tersembunyi, kelangkaan/urgensi/social proof palsu, preseleksi, confirmshaming, sulit dibatalkan, iklan menyamar",
+    "kelengkapan": {"domain_terdokumentasi": 16, "perlu_uji_primer": 3, "dipantau": 1, "vonis": "Tidak ada pertanyaan UX yang dapat di-desk-research yang masih terbuka per 12 Des 2026"}
   }
 }
-
