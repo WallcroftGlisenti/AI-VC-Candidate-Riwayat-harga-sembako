@@ -6,6 +6,12 @@ const dir = require('path').join(__dirname, '..');
 const html = fs.readFileSync(path.join(dir, 'app.html'), 'utf8');
 const js = fs.readFileSync(path.join(dir, 'app.js'), 'utf8');
 
+// REGRESSION GUARD: app.html wajib memuat app.js via <script src>
+if (!/<script\s+src="app\.js">/.test(html)) {
+  console.error('FATAL: app.html tidak memuat <script src="app.js"> — demo tidak akan berjalan di browser!');
+  process.exit(1);
+}
+
 const errors = [];
 const vc = new VirtualConsole();
 vc.on('jsdomError', e => errors.push('JSDOM: ' + e.message));
