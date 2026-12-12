@@ -5,14 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Demo — Sembako Tracker</title>
 <meta name="description" content="Demo interaktif Sembako Tracker: cari harga sembako, lihat riwayat harga, bandingkan toko, set alert, dan pindai struk.">
-<meta name="theme-color" content="#0B3D2E">
+<meta name="theme-color" content="#03110B">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body class="app-body">
+
+<div id="progress"></div>
+<div class="aurora" aria-hidden="true"><span class="a1"></span><span class="a2"></span><span class="a3"></span><span class="a4"></span></div>
+<div class="grain" aria-hidden="true"></div>
+<div id="cursor" aria-hidden="true"></div>
+
 
 <header class="app-top">
   <a href="index.html" class="back-link">← Beranda</a>
@@ -176,5 +183,12 @@
     </div>
   </div>
 </main>
+
+<div style="text-align:center;padding:0 0 40px;font-size:.75rem;color:var(--faint)">
+  Demo interaktif — semua data ilustrasi · <a href="index.html" style="color:var(--emerald-2);font-weight:700">← Kembali ke beranda</a>
+</div>
+
+<script src="effects.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

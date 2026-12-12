@@ -5,17 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sembako Tracker — Harga sembako, akhirnya transparan</title>
 <meta name="description" content="Lacak dan bandingkan riwayat harga sembako lintas warung, pasar, minimarket, dan supermarket. Pindai struk, lihat riwayat harga, dapat notifikasi saat harga turun.">
-<meta name="theme-color" content="#0B3D2E">
+<meta name="theme-color" content="#03110B">
 <meta property="og:title" content="Sembako Tracker — Harga sembako, akhirnya transparan">
 <meta property="og:description" content="Riwayat & perbandingan harga sembako untuk 282 juta konsumen Indonesia.">
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
+<!-- Lapisan dekoratif -->
+<div id="progress"></div>
+<div class="aurora" aria-hidden="true"><span class="a1"></span><span class="a2"></span><span class="a3"></span><span class="a4"></span></div>
+<div class="grain" aria-hidden="true"></div>
+<div id="cursor" aria-hidden="true"></div>
+
 
 <!-- NAVBAR -->
 <header class="nav" id="nav">
@@ -50,9 +58,10 @@
 
 <!-- HERO -->
 <section class="hero">
-  <div class="blob b1"></div>
-  <div class="blob b2"></div>
-  <div class="blob b3"></div>
+  <span class="orb o1" aria-hidden="true"></span>
+  <span class="orb o2" aria-hidden="true"></span>
+  <span class="orb o3" aria-hidden="true"></span>
+  <span class="orb o4" aria-hidden="true"></span>
   <div class="container hero-grid">
     <div class="hero-copy">
       <span class="eyebrow">Riset pasar 2026 · Data Desember 2026</span>
@@ -69,6 +78,7 @@
       </div>
     </div>
     <div class="phone-wrap">
+      <div class="phone-ring" aria-hidden="true"></div>
       <div class="float-card fc-1"><span class="emoji">🌶️</span><div>Cabai rawit merah<small>turun 6% minggu ini</small></div></div>
       <div class="float-card fc-2"><span class="emoji">🏪</span><div>Warung Bu Tini<small>paling murah di sekitarmu</small></div></div>
       <div class="float-card fc-3"><span class="emoji">🔔</span><div>Alert harga<small>beras di bawah Rp15.000</small></div></div>
@@ -342,6 +352,7 @@
   </div>
 </footer>
 
+<script src="effects.js"></script>
 <script>
 /* ---------- Navbar scroll ---------- */
 const nav = document.getElementById('nav');
@@ -363,7 +374,9 @@ mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => 
 
 /* ---------- Reveal on scroll ---------- */
 const io = new IntersectionObserver(entries => {
-  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+  entries.forEach(e => {
+    if (e.isIntersecting || e.boundingClientRect.top < 0) { e.target.classList.add('visible'); io.unobserve(e.target); }
+  });
 }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
